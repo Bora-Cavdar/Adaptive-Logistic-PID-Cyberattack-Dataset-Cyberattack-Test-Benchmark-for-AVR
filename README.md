@@ -1,3 +1,29 @@
+## Repository Contents
+
+This repository contains the MATLAB/Simulink files, benchmark scripts, cyberattack scenarios, and datasets developed for the study entitled:
+
+**Design of a Novel Adaptive Logistic PID Controller to Improve Terminal Voltage Response of Synchronous Generators and Cyberattack Detection**
+
+The repository is organized into three main folders:
+
+### 1. AVR System Model
+
+This folder contains the MATLAB `.m` files and Simulink `.slx` model files required to simulate the basic AVR system. It includes the nominal AVR system parameters, PID controller parameters, and time-domain simulation scripts. This folder is provided to present the fundamental AVR system structure used in the study and to allow users to run the baseline AVR simulation.
+
+### 2. Benchmark for Comparing Controllers in an AVR System
+
+This folder contains the cyberattack benchmark platform developed for testing and comparing different controllers under identical AVR cyberattack scenarios. Researchers can replace the PID controller block in the provided Simulink model with their own controller structure and evaluate its performance under the same SLP, FDI, and DoS scenarios.
+
+The benchmark scripts generate ITAE-based performance results and compare the tested controller with the A-LogPID controller proposed in the related study.
+
+### 3. Dataset for Deep or Machine Learning Research in AVR System
+
+This folder contains the cyberattack dataset generated from the A-LogPID-controlled AVR system. The dataset includes normal and cyberattack scenarios and is intended for artificial intelligence-based studies, including normal/attack classification, FDI and DoS attack detection, and attack type classification.
+
+The dataset includes time-domain voltage responses, attack parameters, performance indices, simulation time, and class labels.
+
+---
+
 ## Description
 
 The files in this repository have been developed as part of the academic study described below. The code, simulation data, and figures are shared to enable reproducibility of the proposed methods and to support further research by the academic community. If you make use of the materials in this repository, you may cite the related publication as follows:
