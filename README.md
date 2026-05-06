@@ -22,8 +22,6 @@ This folder contains the cyberattack dataset generated from the A-LogPID-control
 
 The dataset includes time-domain voltage responses, attack parameters, performance indices, simulation time, and class labels.
 
----
-
 ## Description
 
 The files in this repository have been developed as part of the academic study described below. The code, simulation data, and figures are shared to enable reproducibility of the proposed methods and to support further research by the academic community. If you make use of the materials in this repository, you may cite the related publication as follows:
