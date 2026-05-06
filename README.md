@@ -52,4 +52,4 @@ Automatic voltage regulation (AVR) is an essential component of the stability an
 
 ## License and Citation
 
-The source codes and MATLAB/Simulink files are shared under the MIT License. The datasets, benchmark files, simulation outputs, figures, and documentation are shared under CC BY 4.0, unless otherwise stated. If you use any material from this repository, please cite the related academic publication.
+All materials in this repository may be used for academic and research purposes, provided that the related academic publication is properly cited.
