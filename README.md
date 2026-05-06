@@ -8,7 +8,7 @@ The repository is organized into three main folders:
 
 ### 1. AVR System Model
 
-This folder contains the MATLAB `.m` files and Simulink `.slx` model files required to simulate the basic AVR system. It includes the nominal AVR system parameters, PID controller parameters, and time-domain simulation scripts. This folder is provided to present the fundamental AVR system structure used in the study and to allow users to run the baseline AVR simulation.
+This folder contains the MATLAB `.m` files and Simulink `.slx` model files required to simulate the basic AVR system. It includes the nominal AVR system parameters, PID controller parameters, and time-domain simulation scripts. This folder is provided to present the fundamental AVR system structure used in the study and to allow users to run the baseline AVR simulation. In addition, the file `Transient_Response_LogPID.xlsx` is provided as a reference time-domain response obtained from the Adaptive Logistic PID (A-LogPID) controller proposed in the related study. Researchers may use this file to compare the transient response of their own controller with the reported A-LogPID result under the same AVR system configuration.
 
 ### 2. Benchmark for Comparing Controllers in an AVR System
 
