@@ -1,1 +1,21 @@
+# License and Citation
 
+Copyright (c) 2026 Bora Çavdar, Erdinç Şahin, and Fatih Mehmet Nuroğlu
+
+This repository contains MATLAB/Simulink models, source codes, benchmark files, datasets, figures, and documentation developed for the academic study:
+
+**Design of a Novel Adaptive Logistic PID Controller to Improve Terminal Voltage Response of Synchronous Generators and Cyberattack Detection**
+
+## License
+
+The source codes and MATLAB/Simulink files in this repository are shared under the MIT License.
+
+The datasets, benchmark files, simulation outputs, figures, and documentation files are shared under the Creative Commons Attribution 4.0 International License (CC BY 4.0), unless otherwise stated.
+
+## Citation
+
+If you use any material from this repository, including the code, models, datasets, benchmark files, or figures, please cite the related academic publication.
+
+## Disclaimer
+
+The materials are provided for academic and research purposes. The authors are not responsible for any errors, misuse, or consequences arising from the use of these materials.
